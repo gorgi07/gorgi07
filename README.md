@@ -2,10 +2,9 @@
 
 ### Backend Software Engineer
 
-Building reliable backend systems with a focus on
-software architecture, performance and maintainability.
+I'm a Software Engineering student at [ITMO University](https://itmo.ru/), passionate about distributed systems, backend architecture and low-level programming.
 
-🎓 Software Engineering Student @ [ITMO University](https://itmo.ru/)
+I enjoy exploring how systems work at every level — from Linux kernel modules and network protocols to distributed databases and web applications.
 
 ## Tech Stack
 
