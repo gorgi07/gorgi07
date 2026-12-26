@@ -6,17 +6,6 @@ I'm a Software Engineering student at [ITMO University](https://itmo.ru/), passi
 
 I enjoy exploring how systems work at every level — from Linux kernel modules and network protocols to distributed databases and web applications.
 
-## Featured Projects
-
-| Project | What it does | Built with |
-| --- | --- | --- |
-| [Orbis](https://github.com/gorgi07/orbis) | Keep a shared registry in sync and detect conflicting edits. | Kotlin, Spring Boot, PostgreSQL |
-| [CinemaSpace](https://github.com/gorgi07/CinemaSpace) | Prevent double bookings and track events across a three-node cluster. | FastAPI, Redis, ScyllaDB |
-| [LLM Compare](https://github.com/gorgi07/llm-compare) | Compare streaming responses from up to four models, including latency and estimated cost. | TypeScript, Node.js |
-| [OS-eBPF-XDP](https://github.com/gorgi07/OS-eBPF-XDP) | Filter IPv4 packets and rate-limit traffic per source IP in the Linux kernel. | C, eBPF, XDP |
-| [OS-VTFS](https://github.com/gorgi07/OS-VTFS) | Mount a filesystem backed by RAM or a remote HTTP service. | C, Python, SQLite |
-| [MusicBandServer](https://github.com/gorgi07/MusicBandServer) | Handle concurrent TCP requests and enforce record ownership. | Java NIO, JDBC, PostgreSQL |
-
 ## Tech Stack
 
 ### Languages
